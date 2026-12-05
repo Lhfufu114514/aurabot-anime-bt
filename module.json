@@ -1,0 +1,26 @@
+{
+  "id": "anime-bt",
+  "name": "番剧磁力",
+  "version": "1.11.1",
+  "description": "找番剧资源 + 追番订阅 + B站正版：群里说「鱼鱼找番」开 10 分钟窗口，每人每小时 5 次",
+  "category": "tool",
+  "tags": [
+    "番剧",
+    "磁力",
+    "BT",
+    "动漫",
+    "订阅",
+    "追番",
+    "B站",
+    "蜜柑",
+    "动漫花园"
+  ],
+  "author": "大肥鱼的主人",
+  "license": "MIT",
+  "api": 1,
+  "minPluginVersion": "1.3.0",
+  "requires": [],
+  "capabilities": [
+    "network"
+  ]
+}

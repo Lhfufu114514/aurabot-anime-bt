@@ -1,0 +1,10 @@
+# 运行时产物（DSH 热重载快照、日志、本机数据），不进仓库
+.aurabot-cache/
+node_modules/
+*.log
+state.json
+quota.json
+gates.json
+subscriptions.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "name": "aurabot-anime-bt",
+  "version": "1.11.1",
+  "description": "Aurabot 模块：番剧磁力（kisssub / 蜜柑 / 动漫花园 / ACG.RIP / 琉璃神社 / Sukebei + Bangumi 认番 + 追番订阅）",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "大肥鱼的主人",
+  "keywords": ["aurabot", "dsh", "anime", "magnet", "bangumi"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
